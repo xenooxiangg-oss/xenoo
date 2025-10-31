@@ -1,0 +1,36 @@
+index.html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopZero</title>
+  <style>
+    body {
+      background-color: #0d0d0d;
+      color: #eaeaea;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 3em;
+      color: #00ffff;
+    }
+    p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+    footer {
+      margin-top: 40px;
+      color: #555;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <h1>ShopZero</h1>
+  <p>Website resmi jual akun game terpercaya 💎</p>
+  <footer>© 2025 ShopZero. All rights reserved.</footer>
+</body>
+</html>
